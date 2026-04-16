@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657041957942",
+    "project_id": "pertama-19824",
+    "storage_bucket": "pertama-19824.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657041957942:android:3afb007531df5040fbe497",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjk_uTqOjK_4ljWa-DX7PGGeq4jtUJO7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
